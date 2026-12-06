@@ -142,3 +142,7 @@ Bu proje, mekânsal veri bilimini herkes için kolaylaştırmak amacıyla geliş
 ---
 > [!TIP]
 > **Öneri:** Verileri haritada görmek için [geojson.io](http://geojson.io) sitesine `/getPoints`'ten gelen cevabı yapıştırabilirsin!
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
