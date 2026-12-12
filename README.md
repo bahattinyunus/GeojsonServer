@@ -143,10 +143,12 @@ Bu proje, mekânsal veri bilimini herkes için kolaylaştırmak amacıyla geliş
 > [!TIP]
 > **Öneri:** Verileri haritada görmek için [geojson.io](http://geojson.io) sitesine `/getPoints`'ten gelen cevabı yapıştırabilirsin!
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
